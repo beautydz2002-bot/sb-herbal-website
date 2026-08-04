@@ -1,0 +1,754 @@
+body{
+
+}
+
+.hero{
+    background:url("yaya.jpg");
+    background-size:cover;
+    background-position:center;
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+
+
+.hero h1{
+    font-size:60px;
+    font-weight:bold;
+}
+
+.hero p{
+    font-size:22px;
+}
+/* Hero Carousel */
+
+.slider-image{
+    height:85vh;
+    object-fit:cover;
+}
+
+.carousel-caption{
+    background:rgba(0,0,0,0.45);
+    padding:20px;
+    border-radius:15px;
+}
+
+.carousel-caption h1{
+    font-size:50px;
+    font-weight:bold;
+}
+
+.carousel-caption p{
+    font-size:22px;
+}
+/* Why Choose Us */
+
+.card{
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card i{
+    color:#198754;
+}
+/* Customer Reviews */
+
+.card h1{
+    font-size:30px;
+}
+
+.card p{
+    font-size:16px;
+    line-height:1.6;
+}
+/* Contact Section */
+
+#contact{
+
+background:#f8f9fa;
+
+border-radius:20px;
+
+}
+
+#contact h4{
+
+margin-bottom:20px;
+
+}
+
+#contact p{
+
+font-size:18px;
+
+}
+/* Footer */
+
+footer{
+
+margin-top:50px;
+
+}
+
+footer a{
+
+transition:.3s;
+
+}
+
+footer a:hover{
+
+color:gold !important;
+
+}
+
+footer i{
+
+transition:.3s;
+
+}
+
+footer i:hover{
+
+transform:scale(1.2);
+
+}
+/* Preloader */
+
+#preloader{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100vh;
+
+background:white;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+z-index:9999;
+
+}
+
+.loader{
+
+width:70px;
+
+height:70px;
+
+border:8px solid #ddd;
+
+border-top:8px solid green;
+
+border-radius:50%;
+
+animation:spin 1s linear infinite;
+
+margin-bottom:20px;
+
+}
+
+@keyframes spin{
+
+0%{
+
+transform:rotate(0deg);
+
+}
+
+100%{
+
+transform:rotate(360deg);
+
+}
+
+}
+/* 
+   Dark Mode
+ */
+
+.dark-mode{
+    background-color:#121212;
+    color:white;
+}
+
+.dark-mode .card{
+    background-color:#1f1f1f;
+    color:white;
+}
+
+.dark-mode .navbar{
+    background-color:#000 !important;
+}
+
+.dark-mode footer{
+    background-color:#000 !important;
+}
+
+.dark-mode #contact{
+    background-color:#222;
+}
+
+.dark-mode .form-control{
+    background-color:#333;
+    color:white;
+    border:1px solid #555;
+}
+
+.dark-mode .form-control::placeholder{
+    color:#ccc;
+}
+/* Statistics Section */
+
+#customers,
+#productsCount,
+#orders,
+#experience{
+
+font-size:55px;
+
+font-weight:bold;
+
+color:#198754;
+
+}
+
+section h5{
+
+margin-top:10px;
+
+font-weight:600;
+
+}
+/* 
+   Product Gallery*/
+
+.gallery-card{
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+    transition:.4s;
+
+}
+
+.gallery-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.gallery-card img{
+
+    width:100%;
+
+    height:300px;
+
+    object-fit:cover;
+
+    transition:.4s;
+
+}
+
+.gallery-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.gallery-card h4{
+    padding:15px;
+    color:#198754;
+    font-weight:bold;
+}
+
+.whatsapp-float{
+
+position:fixed;
+
+bottom:25px;
+
+right:25px;
+
+width:65px;
+
+height:65px;
+
+background:#25D366;
+
+color:white;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:32px;
+
+text-decoration:none;
+
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+z-index:999;
+
+transition:.3s;
+
+}
+
+.whatsapp-float:hover{
+
+transform:scale(1.15);
+
+color:white;
+
+}
+/* Featured Products */
+
+#featured .card{
+
+border:none;
+
+border-radius:15px;
+
+transition:.4s;
+
+}
+
+#featured .card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+}
+
+#featured img{
+
+height:280px;
+
+object-fit:cover;
+
+}
+
+#featured h3{
+
+font-weight:bold;
+
+}
+/* Team Section */
+
+#team img{
+
+object-fit:cover;
+
+border:5px solid #198754;
+
+}
+
+#team .card{
+
+border:none;
+
+transition:.4s;
+
+}
+
+#team .card:hover{
+
+transform:translateY(-10px);
+
+}
+/* Scroll To Top Button */
+
+#topBtn{
+
+display:none;
+
+position:fixed;
+
+bottom:100px;
+
+right:25px;
+
+z-index:999;
+
+border:none;
+
+outline:none;
+
+background:#198754;
+
+color:white;
+
+cursor:pointer;
+
+padding:15px;
+
+border-radius:50%;
+
+font-size:22px;
+
+transition:.3s;
+
+}
+
+#topBtn:hover{
+
+background:#145c32;
+
+transform:scale(1.1);
+
+}
+
+/* Smooth Scrolling */
+
+html{
+
+scroll-behavior:smooth;
+
+}
+/* Why Choose Us */
+
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* Statistics */
+
+#customers,
+#productsCount,
+#orders,
+#experience{
+
+font-size:50px;
+font-weight:bold;
+color:#198754;
+
+/* Products */
+
+#products .card-img-top{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+#products .card{
+    display:flex;
+    flex-direction:column;
+}
+
+#products .card-body{
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+#products .btn{
+    width:100%;
+}
+
+.card .btn{
+
+width:100%;
+
+}
+/* Reviews */
+
+#reviews .card{
+
+border:none;
+
+transition:.3s;
+
+}
+
+#reviews .card:hover{
+
+transform:translateY(-8px);
+
+}
+
+#gallery .row{
+    display:flex;
+    flex-wrap:wrap;
+}
+
+#gallery .col-md-4{
+    display:flex;
+    margin-bottom:20px;
+}
+
+#gallery img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+#gallery img:hover{
+
+transform:scale(1.05);
+
+}
+
+/* Team */
+
+#team img{
+
+object-fit:cover;
+
+border:5px solid #198754;
+
+}
+
+#team .card{
+
+border:none;
+
+transition:.3s;
+
+}
+
+#team .card:hover{
+
+transform:translateY(-10px);
+
+}
+/* Floating WhatsApp */
+
+.whatsapp-float{
+
+position:fixed;
+
+bottom:20px;
+
+right:20px;
+
+background:#25D366;
+
+color:white;
+
+width:60px;
+
+height:60px;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:30px;
+
+text-decoration:none;
+
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+z-index:999;
+
+transition:.3s;
+
+}
+
+.whatsapp-float:hover{
+
+transform:scale(1.1);
+
+color:white;
+
+}
+.card-img-top{
+    height:300px;
+    object-fit:cover;
+}
+
+
+/* Make all product cards the same height */
+
+.card{
+    height: 100%;
+}
+/* Product Gallery */
+
+#gallery .col-md-4{
+    margin-bottom:20px;
+}
+
+#gallery img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    border-radius:10px;
+}
+/* 
+   PRODUCT QUANTITY SELECTOR
+ */
+
+.quantity-selector {
+    margin-top: 15px;
+}
+
+.quantity-selector .minus-btn,
+.quantity-selector .plus-btn {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.quantity-input {
+    width: 60px !important;
+    height: 42px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Add to Cart Button */
+
+.add-cart {
+    min-width: 130px;
+    height: 42px;
+    margin-top: 5px;
+}
+
+/* Keep product card buttons neat */
+
+.card-body .btn {
+    border-radius: 6px;
+}
+
+/*
+   CLEAN PRODUCT SECTION
+ */
+
+#products .product-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+#products .product-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+}
+
+#products .product-description {
+    min-height: 50px;
+}
+
+#products .quantity-control {
+    min-height: 45px;
+}
+
+#products .quantity-control .btn {
+    width: 45px;
+    height: 40px;
+    padding: 0;
+}
+
+#products .quantity-input {
+    height: 40px;
+}
+
+#products .add-cart,
+#products .btn-outline-success {
+    margin: 3px;
+}
+
+@media (max-width: 767px) {
+
+    #products .product-image {
+        height: 300px;
+    }
+
+}
+/* 
+   S&B HERBAL WEBSITE LOADER
+ */
+
+#loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+}
+
+/* Loader content */
+#loader .loader-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Small logo */
+#loader .loader-logo {
+    width: 60px !important;
+    height: 60px !important;
+    max-width: 60px !important;
+    max-height: 60px !important;
+    object-fit: contain !important;
+    display: block !important;
+    margin: 0 auto 10px auto !important;
+    padding: 0 !important;
+    animation: loaderSpin 0.8s linear infinite !important;
+}
+
+/* Loading text */
+#loader p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: #198754;
+    font-weight: 600;
+}
+
+/* Logo rotation */
+@keyframes loaderSpin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
